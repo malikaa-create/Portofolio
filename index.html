@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="page-title">Портфолио</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles-canvas"></canvas>
+<div class="custom-cursor" id="custom-cursor"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <span class="logo" id="logo-name"></span>
+    <nav>
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="sticker sticker-1">🚀</div>
+  <div class="sticker sticker-2">💻</div>
+  <div class="sticker sticker-3">✨</div>
+  <div class="sticker sticker-4">🎨</div>
+  <div class="container">
+    <span class="eyebrow">Открыта для новых проектов</span>
+    <h1 id="hero-title"></h1>
+    <p class="typing-line">&gt; <span id="typing-text"></span><span class="blinker">_</span></p>
+    <p class="subtitle" id="hero-subtitle"></p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary" id="hero-cta-primary"></a>
+      <a href="#contact" class="btn btn-ghost" id="hero-cta-secondary"></a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="container">
+    <h2>Обо мне</h2>
+    <p id="about-text"></p>
+  </div>
+</section>
+
+<section id="skills" class="skills">
+  <div class="container">
+    <h2>Навыки</h2>
+    <div class="skills-list" id="skills-list"></div>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="container">
+    <h2>Услуги</h2>
+    <div class="services-grid" id="services-grid"></div>
+  </div>
+</section>
+
+<section id="projects" class="projects">
+  <div class="container">
+    <h2>Проекты</h2>
+    <div class="project-grid" id="project-grid"></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container cta-inner">
+    <h2 id="cta-title"></h2>
+    <p id="cta-text"></p>
+    <a href="#" class="btn btn-primary" id="cta-button"></a>
+  </div>
+</section>
+
+<footer id="contact" class="footer">
+  <div class="container">
+    <h2>Контакты</h2>
+    <p>Email: <a id="contact-email" href="#"></a></p>
+    <div class="socials">
+      <a id="contact-github" href="#">GitHub</a>
+      <a id="contact-linkedin" href="#">LinkedIn</a>
+      <a id="contact-telegram" href="#">Telegram</a>
+    </div>
+    <p class="copyright" id="copyright"></p>
+  </div>
+</footer>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
