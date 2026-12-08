@@ -1,94 +1,90 @@
-// ===================================================================
-// РЕДАКТИРУЙ ТОЛЬКО ЭТОТ ФАЙЛ. Меняй текст между кавычками " ".
-// Ничего в других файлах (index.html, style.css, script.js) трогать не надо.
-// После изменений сохрани файл (Ctrl+S) и обнови страницу в браузере (F5).
-// ===================================================================
-
 const siteData = {
-
-  // ---------- ЦВЕТА САЙТА ----------
-  // Впиши любой цвет в формате HEX (например #ff6600 — оранжевый)
-  theme: {
-    accent: "#8b6bff",      // акцентный цвет (кнопки, ссылки, заголовки-хайлайты) — фиолетовый
-    background: "#0d0d12",  // фон сайта — почти чёрный
-    backgroundAlt: "#17171f", // фон карточек и блоков — чуть светлее фона
-    text: "#f2f2f5",        // основной цвет текста — светлый
-    textMuted: "#9a9aa8"    // приглушённый цвет (описания)
+  "theme": {
+    "accent": "#8b6bff",
+    "background": "#0d0d12",
+    "backgroundAlt": "#17171f",
+    "text": "#f2f2f5",
+    "textMuted": "#9a9aa8"
   },
-
-  // ---------- ШАПКА / ПРИВЕТСТВИЕ ----------
-  name: "Almas",
-  heroTitle: "Привет, я Алмас",
-  heroSubtitle: "Разработчик, делаю веб-проекты и учусь новому каждый день.",
-  heroCtaPrimary: "Смотреть проекты",       // текст первой кнопки (ведёт к проектам)
-  heroCtaSecondary: "Связаться со мной",    // текст второй кнопки (ведёт в Telegram)
-
-  // Слова, которые "печатаются" по очереди под заголовком (эффект терминала)
-  typingWords: [
-    "Веб-разработчик",
-    "Делаю сайты на заказ",
-    "Учусь новому каждый день"
+  "name": "Malika Amangeldi",
+  "heroTitle": "Hi, I'm Malika",
+  "heroSubtitle": "Big Data Analysis student at Astana IT University. Exploring data analytics, databases and software development.",
+  "heroCtaPrimary": "View projects",
+  "heroCtaSecondary": "Contact",
+  "typingWords": [
+    "Big Data Analysis student",
+    "Python & SQL",
+    "Open to internships"
   ],
-
-  // ---------- ОБО МНЕ ----------
-  about: "Здесь напиши 3-5 предложений о себе: чем занимаешься, какие технологии знаешь, что тебе интересно, чего хочешь добиться.",
-
-  // ---------- УСЛУГИ ----------
-  // Показывается блоком-приглашением для будущих заказчиков.
-  // Добавляй/удаляй объекты { ... } так же, как в проектах.
-  services: [
+  "about": "I am a second-year Big Data Analysis student in Astana, Kazakhstan. My academic work includes programming, relational databases, statistics and computer networks. I am looking for a data or IT internship to apply and develop my skills.",
+  "services": [
     {
-      title: "Вёрстка сайтов",
-      description: "Адаптивные сайты-визитки и лендинги на HTML/CSS/JS."
+      "title": "Data analysis",
+      "description": "Academic experience with probability, statistics and data collection."
     },
     {
-      title: "Разработка на заказ",
-      description: "Небольшие веб-приложения и скрипты под конкретную задачу."
+      "title": "Databases",
+      "description": "Relational database coursework and a Java/PostgreSQL music library project."
     },
     {
-      title: "Доработка и поддержка",
-      description: "Правки существующего сайта, добавление новых функций."
+      "title": "Software development",
+      "description": "Academic programming projects using Python and Java."
     }
   ],
-
-  // ---------- ПРИЗЫВ К ДЕЙСТВИЮ (перед контактами) ----------
-  cta: {
-    title: "Есть задача для меня?",
-    text: "Открыта для новых проектов и заказов — напишите, обсудим детали.",
-    buttonText: "Написать в Telegram"
+  "cta": {
+    "title": "Open to internships",
+    "text": "Interested in data analytics, BI and IT internship opportunities.",
+    "buttonText": "Find me on GitHub"
   },
-
-  // ---------- НАВЫКИ ----------
-  // Просто список — добавляй или удаляй строки, разделяя запятой
-  skills: [
-    "JavaScript",
-    "HTML / CSS",
-    "Python",
-    "Git"
+  "skills": [
+    "Python (coursework)",
+    "Java",
+    "SQL",
+    "PostgreSQL",
+    "Statistics",
+    "HTML / CSS / JavaScript (portfolio)",
+    "Git / GitHub",
+    "Cisco Packet Tracer (coursework)"
   ],
-
-  // ---------- ПРОЕКТЫ ----------
-  // Чтобы добавить новый проект — скопируй блок { ... } целиком, включая скобки,
-  // и вставь после запятой перед закрывающей ]
-  // Чтобы удалить проект — удали весь его блок { ... } вместе с запятой
-  projects: [
+  "projects": [
     {
-      // Реальный проект с GitHub (almasjssDev/vacancy-bot)
-      title: "Vacancy Bot",
-      description: "Telegram-бот для поиска вакансий: подтягивает вакансии, показывает статистику зарплат, советы по резюме и мини-квизы для подготовки к собеседованию.",
-      tags: ["Python", "Telegram Bot", "Docker"],
-      demoLink: "#",
-      codeLink: "https://github.com/almasjssDev/vacancy-bot"
+      "title": "Music Library",
+      "description": "Academic Java project with song, artist and playlist models, data access objects, REST controllers and a web interface.",
+      "tags": [
+        "Java",
+        "PostgreSQL",
+        "DAO",
+        "REST"
+      ],
+      "codeLink": "https://github.com/malikaa-create/Malika"
+    },
+    {
+      "title": "Airport Database",
+      "description": "SQL coursework involving relational tables and joins for flights, passengers and bookings. Original files unavailable.",
+      "tags": [
+        "SQL",
+        "Relational databases"
+      ]
+    },
+    {
+      "title": "Task Manager",
+      "description": "Group coursework: a Python console application for managing tasks. Original source currently unavailable.",
+      "tags": [
+        "Python",
+        "OOP",
+        "JSON"
+      ]
+    },
+    {
+      "title": "Statistical Analysis",
+      "description": "Coursework in probability distributions and confidence intervals.",
+      "tags": [
+        "Statistics",
+        "Probability"
+      ]
     }
-    // Когда на GitHub появятся новые публичные репозитории — скопируй блок выше
-    // и вставь ещё один такой же, поменяв title/description/tags/codeLink.
   ],
-
-  // ---------- КОНТАКТЫ ----------
-  contact: {
-    email: "???@gmail.com",
-    github: "https://github.com/almasjssDev",
-    linkedin: "#",
-    telegram: "https://t.me/almasjss"
+  "contact": {
+    "github": "https://github.com/malikaa-create"
   }
 };
