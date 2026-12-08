@@ -67,13 +67,16 @@ const siteData = {
       ]
     },
     {
-      "title": "Task Manager",
-      "description": "Group coursework: a Python console application for managing tasks. Original source currently unavailable.",
+      "title": "Task Manager Web",
+      "description": "Academic Python and Flask web application for task management, search, filtering, priorities and statistics, with JSON storage and unit tests.",
       "tags": [
         "Python",
+        "Flask",
+        "JSON",
         "OOP",
-        "JSON"
-      ]
+        "unittest"
+      ],
+      "codeLink": "https://github.com/malikaa-create/task-manager-web"
     },
     {
       "title": "Statistical Analysis",
