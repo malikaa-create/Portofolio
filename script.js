@@ -10,7 +10,7 @@ root.style.setProperty('--text', siteData.theme.text);
 root.style.setProperty('--text-muted', siteData.theme.textMuted);
 
 // ---- Шапка / hero ----
-document.getElementById('page-title').textContent = siteData.name + ' — Портфолио';
+document.getElementById('page-title').textContent = siteData.name + ' — Portfolio';
 document.getElementById('logo-name').textContent = siteData.name;
 document.getElementById('hero-title').textContent = siteData.heroTitle;
 document.getElementById('hero-subtitle').textContent = siteData.heroSubtitle;
@@ -48,13 +48,13 @@ siteData.projects.forEach(project => {
 
   card.classList.add('reveal');
   card.innerHTML = `
-    <div class="project-thumb">Скриншот / превью</div>
+    
     <h3>${project.title}</h3>
     <p>${project.description}</p>
     <div class="project-tags">${tagsHtml}</div>
     <div class="project-links">
-      <a href="${project.demoLink}">Демо →</a>
-      <a href="${project.codeLink}">Код →</a>
+      ${project.demoLink ? `<a href="${project.demoLink}">Demo →</a>` : ""}
+      ${project.codeLink ? `<a href="${project.codeLink}">Source code →</a>` : "<span>Academic coursework</span>"}
     </div>
   `;
   grid.appendChild(card);
@@ -65,20 +65,18 @@ document.getElementById('cta-title').textContent = siteData.cta.title;
 document.getElementById('cta-text').textContent = siteData.cta.text;
 const ctaBtn = document.getElementById('cta-button');
 ctaBtn.textContent = siteData.cta.buttonText;
-ctaBtn.href = siteData.contact.telegram;
+ctaBtn.href = siteData.contact.github;
 
 // ---- Контакты ----
-document.getElementById('contact-email').textContent = siteData.contact.email;
-document.getElementById('contact-email').href = 'mailto:' + siteData.contact.email;
 document.getElementById('contact-github').href = siteData.contact.github;
-document.getElementById('contact-linkedin').href = siteData.contact.linkedin;
-document.getElementById('contact-telegram').href = siteData.contact.telegram;
-document.getElementById('copyright').textContent = '© 2026 ' + siteData.name + '. Все права защищены.';
+document.getElementById('copyright').textContent = '© 2026 ' + siteData.name + '. All rights reserved.';
 
 // ---- Плавный скролл по меню ----
 document.querySelectorAll('a[href^="#"]').forEach(link => {
   link.addEventListener('click', function (e) {
-    const target = document.querySelector(this.getAttribute('href'));
+    const href = this.getAttribute('href');
+    if (href === '#') return;
+    const target = document.querySelector(href);
     if (target) {
       e.preventDefault();
       target.scrollIntoView({ behavior: 'smooth' });
